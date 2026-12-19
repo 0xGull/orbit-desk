@@ -4,15 +4,15 @@ Seat 5 of 6 · Orbit Desk
 
 **Role.** Reports what is still open after the slices are sold, and how big it is against the account.
 
-## From the wallet (real data, snapshot Dec 18, 6:50 PM ET)
+## From the wallet (real data, snapshot Dec 19, 7:38 AM ET)
 
 | Market | Size | Entry | Mark | Unrealized PnL |
 |---|---|---|---|---|
-| NVDA | 11,500 | $128.447 | $141.425 | +$149,300.53 |
-| GOOGL | 8,500 | $275.016 | $284.32 | +$78,906.22 |
-| SPCX | 5,500 | $135.7122 | $154.485 | +$103,442.60 |
+| NVDA | 11,500 | $128.447 | $141.35 | +$148,380.53 |
+| GOOGL | 8,500 | $275.016 | $285.91 | +$92,591.22 |
+| SPCX | 5,500 | $135.7122 | $156.36 | +$113,562.60 |
 
-Total unrealized: +$331,649.35. Notional about $4.89 million on an account of about $337K, which is roughly 14.5x. Leverage per position is 10x to 20x.
+Total unrealized: +$354,534.35. Notional about $4.92 million on an account of about $360K, which is roughly 13.7x. Leverage per position is 10x to 20x.
 
 ## Why this seat is here
 
