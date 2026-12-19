@@ -37,11 +37,11 @@ python3 scripts/wallet_streak.py 0xccf135ab352d561a15eb7be2a243cc4fcb7f0ab1 --si
 
 ## What is real and what is not
 
-**Real: the wallet.** `0xccf135ab352d561a15eb7be2a243cc4fcb7f0ab1`, Hyperliquid, Dec 3 to 17 2026. After his last losing close (Dec 3, 3:11 PM ET, -$523.97) he made 2,470 closing fills in a row with no loss, for $343,810.14 of closed PnL before fees. Open positions are a snapshot from Dec 18, 6:50 PM ET and move every minute.
+**Real: the wallet.** `0xccf135ab352d561a15eb7be2a243cc4fcb7f0ab1`, Hyperliquid, Dec 3 to 17 2026. After his last losing close (Dec 3, 3:11 PM ET, -$523.97) he made 2,470 closing fills in a row with no loss, for $343,810.14 of closed PnL before fees. Open positions are a snapshot from Dec 19, 7:38 AM ET and move every minute.
 
 - `data/wallet_events.csv` is grouped, and prices and PnL are rounded. Summing its rows gives $343,809 and averages can differ from the exact-fill figures by a cent. The exact total comes from the raw fills, which `wallet_streak.py` fetches.
 - Before that streak the wallet **did** lose: Oct 29 to Nov 21 had 93 losing closes out of 631, and Nov 21 to Dec 3 had 10. "No losses" describes the 14 days after Dec 3, nothing else.
-- The wallet holds about $4.89 million in open positions on about $337K of equity, roughly 14.5x. The closes in a row say nothing about the risk in that open book.
+- The wallet holds about $4.92 million in open positions on about $360K of equity, roughly 13.7x. The closes in a row say nothing about the risk in that open book.
 
 **Not real: the $100 run.** `scripts/orbit_sim.py` is an illustrative simulation (seed 5309): 126 trades, 21 losses, 105 wins. Win sizes are random weights scaled so the run ends at exactly $100 to $2,841.77. It is not a backtest, it is not made from market prices, and it is not evidence that the rules make money.
 
