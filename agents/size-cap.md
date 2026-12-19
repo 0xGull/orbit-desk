@@ -14,7 +14,7 @@ One market never gets more than 25% of the account.
 
 ## Where this rule comes from
 
-It is **not** in the wallet. The wallet does the opposite: its three open stock positions are about 14.5x its equity. SIZE CAP is the rule Grok Bot added on top when it rebuilt the desk. It is here because the wallet's own sizing is the risk in this story.
+It is **not** in the wallet. The wallet does the opposite: its three open stock positions are about 13.7x its equity. SIZE CAP is the rule Grok Bot added on top when it rebuilt the desk. It is here because the wallet's own sizing is the risk in this story.
 
 ## Output
 
