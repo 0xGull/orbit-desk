@@ -12,7 +12,7 @@ delta = spot - short  ~  0
 
 If the spot holding and the short are about the same size, the pair does not care where the price goes.
 
-## From the wallet (real data, snapshot Dec 18, 6:50 PM ET)
+## From the wallet (real data, snapshot Dec 19, 7:38 AM ET)
 
 | Leg | Size |
 |---|---|
